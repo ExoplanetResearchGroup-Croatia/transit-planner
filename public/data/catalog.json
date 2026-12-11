@@ -1,4 +1,4 @@
-{"format":"transit-planner-catalog","formatVersion":1,"generated":"2026-12-10T19:41:18.027Z","sources":[{"id":"nasa","name":"NASA Exoplanet Archive, Planetary Systems Composite Parameters","url":"https://exoplanetarchive.ipac.caltech.edu/","retrieved":"2026-12-10","count":4736},{"id":"exoclock","name":"ExoClock project","url":"https://www.exoclock.space/","retrieved":"2026-12-10","count":776}],"fields":["id","name","host","ra","dec","vmag","gmag","tmag","t0","t0Err","period","periodErr","durationH","depthPpt","depthEstimated","source","priority","ephemRef","ocMin","minApertureIn","recentObs"],"rows":[
+{"format":"transit-planner-catalog","formatVersion":1,"generated":"2026-12-11T20:51:47.741Z","sources":[{"id":"nasa","name":"NASA Exoplanet Archive, Planetary Systems Composite Parameters","url":"https://exoplanetarchive.ipac.caltech.edu/","retrieved":"2026-12-11","count":4735},{"id":"exoclock","name":"ExoClock project","url":"https://www.exoclock.space/","retrieved":"2026-12-11","count":776}],"fields":["id","name","host","ra","dec","vmag","gmag","tmag","t0","t0Err","period","periodErr","durationH","depthPpt","depthEstimated","source","priority","ephemRef","ocMin","minApertureIn","recentObs"],"rows":[
 ["55cnce","55 Cnc e","55 Cnc",133.149214,28.330821,5.96,5.714,5.206,2459554.20747,0.0001,0.73654635,1.4e-7,1.56,0.4144,false,"exoclock","high","ExoClock (OSF.IO)",0,71.29,0],
 ["aumicb","AU Mic b","AU Mic",311.289718,-31.3409,8.627,7.84,6.755,2458330.39051,0.00015,8.463,0.000002,3.51,3.0532,false,"exoclock","high","ExoClock (2021A&A...649A.177M)",0,11,0],
 ["aumicc","AU Mic c","AU Mic",311.289718,-31.3409,8.627,7.84,6.755,2458342.2223,0.0005,18.859019,0.000016,4.51,1.8036,false,"exoclock","high","ExoClock (2021A&A...649A.177M)",0,17.86,0],
@@ -101,7 +101,7 @@
 ["hat-p-6b","HAT-P-6 b","HAT-P-6",354.774209,42.465973,10.47,10.306,9.996,2457753.81971,0.00018,3.85299775,2.7e-7,3.51,9.4874,false,"exoclock","medium","ExoClock (OSF.IO)",-0.72,5,2],
 ["hat-p-7b","HAT-P-7 b","HAT-P-7",292.247307,47.969504,10.48,10.365,10.027,2455776.724909,0.000014,2.204736276,4.3e-8,3.95,6.8016,false,"exoclock","low","ExoClock (OSF.IO)",5.12,5.89,8],
 ["hat-p-8b","HAT-P-8 b","HAT-P-8",343.041098,35.447113,10.36,10.149,9.776,2458193.89133,0.00015,3.07634388,2.3e-7,3.93,10.0255,false,"exoclock","low","ExoClock (OSF.IO)",-1.57,5,6],
-["hat-p-9b","HAT-P-9 b","HAT-P-9",110.168567,37.140651,12.34,12.154,11.795,2457336.4804,0.00014,3.92281143,2.6e-7,3.34,12.8844,false,"exoclock","low","ExoClock (OSF.IO)",0.54,5.85,12],
+["hat-p-9b","HAT-P-9 b","HAT-P-9",110.168567,37.140651,12.34,12.154,11.795,2457336.4804,0.00014,3.92281143,2.6e-7,3.34,12.8844,false,"exoclock","low","ExoClock (OSF.IO)",0.95,5.85,11],
 ["hat-p-11b","HAT-P-11 b","HAT-P-11",297.709364,48.08086,9.461,9.151,8.508,2455925.598126,0.000023,4.88780227,1.1e-7,2.34,4.0352,false,"exoclock","low","ExoClock (OSF.IO)",-0.26,8.69,6],
 ["hat-p-12b","HAT-P-12 b","HAT-P-12",209.389445,43.493501,12.84,12.42,11.755,2457041.051539,0.000051,3.21305773,1.2e-7,2.34,25.0912,false,"exoclock","low","ExoClock (OSF.IO)",1.03,5.98,19],
 ["hat-p-13b","HAT-P-13 b","HAT-P-13",129.88253,47.352021,10.42,10.417,9.96,2457007.93881,0.00013,2.9162417,2.1e-7,3.32,7.5697,false,"exoclock","low","ExoClock (OSF.IO)",-2.11,5.73,7],
@@ -3046,7 +3046,6 @@
 ["kepler-1538b","Kepler-1538 b","Kepler-1538",283.345611,45.274357,15.551,15.228,14.781,2455129.03986,0.00961,175.138819,0.002807,10.666,0.6345,false,"nasa",null,"Morton et al. 2016",null,null,null],
 ["kepler-1539b","Kepler-1539 b","Kepler-1539",284.219457,44.268515,15.487,15.309,14.725,2455000.7559,0.00566,133.3036741,0.0008843,7.416,1.199,false,"nasa",null,"Morton et al. 2016",null,null,null],
 ["kepler-1540b","Kepler-1540 b","Kepler-1540",283.344556,41.201754,14.429,14.083,13.332,2455028.62717,0.00264,125.4131177,0.0004189,2.2134,1.345,false,"nasa",null,"Morton et al. 2016",null,null,null],
-["kepler-1541b","Kepler-1541 b","Kepler-1541",283.787087,48.029602,13.944,13.791,13.244,2454966.42687,0.00256,8.40691199,0.00002698,1.8785,0.202,false,"nasa",null,"Morton et al. 2016",null,null,null],
 ["kepler-1542b","Kepler-1542 b","Kepler-1542",285.728476,42.654465,12.734,12.588,12.11,2454967.22178,0.00331,3.95116882,0.00001633,2.5916,0.0609,false,"nasa",null,"Morton et al. 2016",null,null,null],
 ["kepler-1542c","Kepler-1542 c","Kepler-1542",285.728476,42.654465,12.734,12.588,12.11,2454965.86465,0.00386,2.89223021,0.00001472,2.607,0.0443,false,"nasa",null,"Morton et al. 2016",null,null,null],
 ["kepler-1542d","Kepler-1542 d","Kepler-1542",285.728476,42.654465,12.734,12.588,12.11,2454964.74864,0.00285,5.99273738,0.0000226,2.5486,0.0698,false,"nasa",null,"Morton et al. 2016",null,null,null],
@@ -3630,7 +3629,7 @@
 ["qatar-1b","Qatar-1 b","Qatar-1",303.38174,65.162081,12.84,12.476,11.848,2457980.733187,0.000031,1.420024447,3.1e-8,1.66,23.1227,false,"exoclock","low","ExoClock (OSF.IO)",0.1,7.02,43],
 ["qatar-2b","Qatar-2 b","Qatar-2",207.655875,-6.804005,13.3,13.028,12.316,2457153.928453,0.000024,1.337116516,5e-8,1.84,34.136,false,"exoclock","low","ExoClock (OSF.IO)",0.34,9.27,5],
 ["qatar-3b","Qatar-3 b","Qatar-3",359.152013,36.212993,12.88,12.82,12.355,2457565.78263,0.00015,2.50790151,4.8e-7,3.1,9.2776,false,"exoclock","low","ExoClock (OSF.IO)",2.93,9.58,6],
-["qatar-4b","Qatar-4 b","Qatar-4",4.859269,44.027634,13.6,13.411,12.842,2459316.76367,0.00011,1.80536404,3.1e-7,2.14,23.1407,false,"exoclock","low","ExoClock (OSF.IO)",1.05,10.08,25],
+["qatar-4b","Qatar-4 b","Qatar-4",4.859269,44.027634,13.6,13.411,12.842,2459316.76367,0.00011,1.80536404,3.1e-7,2.14,23.1407,false,"exoclock","low","ExoClock (OSF.IO)",1.07,10.08,24],
 ["qatar-5b","Qatar-5 b","Qatar-5",7.053932,42.061373,12.82,12.524,12.04,2457941.41097,0.00014,2.87929808,3.9e-7,2.9,13.666,false,"exoclock","low","ExoClock (OSF.IO)",-3.42,7.53,8],
 ["qatar-6b","Qatar-6 b","Qatar-6",222.210318,22.152544,11.5,11.125,10.532,2459379.354484,0.000093,3.50620196,6e-7,1.59,17.9627,false,"exoclock","low","ExoClock (OSF.IO)",-1.29,5,29],
 ["qatar-7b","Qatar-7 b","Qatar-7",358.515162,37.021829,13.03,12.927,12.489,2458650.89581,0.00015,2.03202355,3.6e-7,3.58,14.5559,false,"exoclock","low","ExoClock (OSF.IO)",-1.2,7.96,7],
