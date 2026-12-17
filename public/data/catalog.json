@@ -1,4 +1,4 @@
-{"format":"transit-planner-catalog","formatVersion":1,"generated":"2026-12-16T00:21:43.654Z","sources":[{"id":"nasa","name":"NASA Exoplanet Archive, Planetary Systems Composite Parameters","url":"https://exoplanetarchive.ipac.caltech.edu/","retrieved":"2026-12-16","count":4735},{"id":"exoclock","name":"ExoClock project","url":"https://www.exoclock.space/","retrieved":"2026-12-16","count":776}],"fields":["id","name","host","ra","dec","vmag","gmag","tmag","t0","t0Err","period","periodErr","durationH","depthPpt","depthEstimated","source","priority","ephemRef","ocMin","minApertureIn","recentObs"],"rows":[
+{"format":"transit-planner-catalog","formatVersion":1,"generated":"2026-12-17T10:57:26.265Z","sources":[{"id":"nasa","name":"NASA Exoplanet Archive, Planetary Systems Composite Parameters","url":"https://exoplanetarchive.ipac.caltech.edu/","retrieved":"2026-12-17","count":4735},{"id":"exoclock","name":"ExoClock project","url":"https://www.exoclock.space/","retrieved":"2026-12-17","count":776}],"fields":["id","name","host","ra","dec","vmag","gmag","tmag","t0","t0Err","period","periodErr","durationH","depthPpt","depthEstimated","source","priority","ephemRef","ocMin","minApertureIn","recentObs"],"rows":[
 ["55cnce","55 Cnc e","55 Cnc",133.149214,28.330821,5.96,5.714,5.206,2459554.20747,0.0001,0.73654635,1.4e-7,1.56,0.4144,false,"exoclock","high","ExoClock (OSF.IO)",0,71.29,0],
 ["aumicb","AU Mic b","AU Mic",311.289718,-31.3409,8.627,7.84,6.755,2458330.39051,0.00015,8.463,0.000002,3.51,3.0532,false,"exoclock","high","ExoClock (2021A&A...649A.177M)",0,11,0],
 ["aumicc","AU Mic c","AU Mic",311.289718,-31.3409,8.627,7.84,6.755,2458342.2223,0.0005,18.859019,0.000016,4.51,1.8036,false,"exoclock","high","ExoClock (2021A&A...649A.177M)",0,17.86,0],
@@ -123,7 +123,7 @@
 ["hat-p-29b","HAT-P-29 b","HAT-P-29",33.13116,51.778767,11.83,11.734,11.279,2457589.9469,0.00022,5.72336883,9.1e-7,3.9,9.0859,false,"exoclock","low","ExoClock (OSF.IO)",0.12,6.68,6],
 ["hat-p-30b","HAT-P-30 b","HAT-P-30",123.949919,5.836764,10.35,10.3,9.939,2458345.764417,0.000088,2.81060085,1.5e-7,2.25,10.9642,false,"exoclock","low","ExoClock (OSF.IO)",-1.63,5,6],
 ["hat-p-31b","HAT-P-31 b","HAT-P-31",271.537708,26.426664,11.67,11.45,11.027,2459150.9749,0.00026,5.0052728,0.0000023,4.81,7.9718,false,"exoclock","medium","ExoClock (OSF.IO)",-3.38,6.7,1],
-["hat-p-32b","HAT-P-32 b","HAT-P-32",31.042823,46.687836,11.44,11.133,10.77,2456819.856194,0.000035,2.150008096,4.8e-8,3.13,26.7061,false,"exoclock","low","ExoClock (OSF.IO)",0.07,5,9],
+["hat-p-32b","HAT-P-32 b","HAT-P-32",31.042823,46.687836,11.44,11.133,10.77,2456819.856194,0.000035,2.150008096,4.8e-8,3.13,26.7061,false,"exoclock","low","ExoClock (OSF.IO)",-0.06,5,10],
 ["hat-p-33b","HAT-P-33 b","HAT-P-33",113.184238,33.835033,11.03,11.024,10.713,2458508.965062,0.000082,3.474477,1.8e-7,4.43,13.1753,false,"exoclock","medium","ExoClock (OSF.IO)",1.02,5,5],
 ["hat-p-34b","HAT-P-34 b","HAT-P-34",303.195361,18.104833,10.4,10.194,9.875,2459013.98616,0.0002,5.45264797,9.3e-7,3.53,7.5057,false,"exoclock","low","ExoClock (OSF.IO)",-0.89,5.45,7],
 ["hat-p-35b","HAT-P-35 b","HAT-P-35",123.250744,4.78706,11.59,12.28,11.9,2458455.87507,0.00027,3.64665853,6.1e-7,3.98,10.7,false,"exoclock","medium","ExoClock (OSF.IO)",1.03,6.71,2],
@@ -245,7 +245,7 @@
 ["hd15337c","HD 15337 c","HD 15337",36.867885,-27.636117,9.1,8.856,8.316,2458414.55162,0.0015,17.180546,0.000026,2.232,0.758,false,"nasa",null,"Ros&aacute;rio et al. 2024",null,null,null],
 ["hd15906b","HD 15906 b","HD 15906",38.27201,-10.351781,9.76,9.477,8.872,2458416.3453,0.0034,10.924709,0.000032,1.81,0.6445,false,"exoclock","high","ExoClock (2023MNRAS.523.3090T)",0,61.64,0],
 ["hd15906c","HD 15906 c","HD 15906",38.27201,-10.351781,9.76,9.477,8.872,2457430.8296,0.0027,21.583298,0.000052,2.17,0.9758,false,"exoclock","high","ExoClock (2023MNRAS.523.3090T)",0,38.9,0],
-["hd17156b","HD 17156 b","HD 17156",42.435361,71.753231,8.16,8.033,7.635,2456581.344218,0.000053,21.21643907,5.3e-7,3.13,6.3258,false,"exoclock","medium","ExoClock (OSF.IO)",-0.14,5,2],
+["hd17156b","HD 17156 b","HD 17156",42.435361,71.753231,8.16,8.033,7.635,2456581.344218,0.000053,21.21643907,5.3e-7,3.13,6.3258,false,"exoclock","medium","ExoClock (OSF.IO)",-0.74,5,2],
 ["hd18599b","HD 18599 b","HD 18599",44.262014,-56.191869,8.99,8.731,8.18,2459111.73946,0.00068,4.1374354,0.0000037,2.06,1.0084,false,"nasa",null,"Desidera et al. 2023",null,null,null],
 ["hd20329b","HD 20329 b","HD 20329",49.178124,15.656354,8.76,8.591,8.136,2459472.14321,0.00082,0.926118,0.00005,1.26,0.221,false,"nasa",null,"Murgas et al. 2022",null,null,null],
 ["hd21520b","HD 21520 b","HD 21520",51.640345,-43.613665,9.17,9.018,8.602,2459160.0157,0.0015,25.1292,0.000089,4.885,0.465,false,"nasa",null,"Nies et al. 2024",null,null,null],
@@ -646,7 +646,7 @@
 ["k2-257b","K2-257 b","K2-257",188.278284,-1.953288,13.716,12.86,11.808,2457583.2875,0.0038,1.60588,0.00014,1.3,0.34,false,"nasa",null,"Livingston et al. 2018",null,null,null],
 ["k2-258b","K2-258 b","K2-258",187.631403,-1.160917,13.361,13.139,12.719,2457586.2928,0.0147,19.0921,0.00633,6,0.49,false,"nasa",null,"Livingston et al. 2018",null,null,null],
 ["k2-259b","K2-259 b","K2-259",186.802695,1.566863,12.511,12.375,11.972,2457585.7094,0.0102,15.48043,0.00392,4.2,0.37,false,"nasa",null,"Livingston et al. 2018",null,null,null],
-["k2-260b","K2-260 b","K2-260",76.867328,16.867721,12.69,12.467,12.036,2457946.81948,0.00011,2.62669745,6e-7,4.26,11.3923,false,"exoclock","medium","ExoClock (OSF.IO)",-2.99,6.75,2],
+["k2-260b","K2-260 b","K2-260",76.867328,16.867721,12.69,12.467,12.036,2457946.81948,0.00011,2.62669745,6e-7,4.26,11.3923,false,"exoclock","medium","ExoClock (OSF.IO)",-4.7,6.75,2],
 ["k2-261b","K2-261 b","K2-261",163.032414,0.493357,10.64,10.459,9.962,2458558.31593,0.00025,11.6334724,0.0000034,5.1,3.402,false,"exoclock","high","ExoClock (OSF.IO)",0,12.2,0],
 ["k2-263b","K2-263 b","K2-263",129.682125,15.680604,11.568,11.405,10.903,2459534.0662,0.0021,50.819172,0.000068,3.7496,0.582,false,"nasa",null,"Palethorpe et al. 2026",null,null,null],
 ["k2-264b","K2-264 b","K2-264",131.358352,19.698401,16.701,15.662,14.489,2458102.59177,0.00523,5.840002,0.000676,1.884,1.8645,true,"nasa",null,"Livingston et al. 2019",null,null,null],
