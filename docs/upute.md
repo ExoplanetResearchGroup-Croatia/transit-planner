@@ -54,7 +54,7 @@ Desno je gumb **Export**.
 
 - Veliki broj lijevo je datum. Uz njega piše trajanje mraka (od–do) i osvijetljenost Mjeseca.
 - Upozorenja koja vrijede za cijelu noć (npr. Mjesec osvijetljen više od 70 %) stoje u zaglavlju noći.
-- Tanka traka iznad redaka prikazuje sumrak (svjetlije = svjetlije nebo) i visinu Mjeseca (točkasta crta).
+- Tanka traka iznad redaka prikazuje sumrak (svjetlije = svjetlije nebo) i visinu Mjeseca (točkasta crta). Sjenčanje dolazi samo od Sunca; broj desno je osvijetljeni dio Mjesečeva diska.
 - Svaki kandidat je **tanka crta preko cijele noći s udubljenjem na mjestu tranzita**. Dubina udubljenja prikazuje dubinu tranzita (logaritamski, pa se duboki tranziti ističu).
   - **Bijelo podebljano** = zakazano.
   - **Sivo** = kandidat.
@@ -92,12 +92,12 @@ Desno je gumb **Export**.
   | **Egress** | Izlazak iz tranzita |
 
 - **Uncertainty** (±σ efemeride), **Depth** (dubina), **Duration** (trajanje) i **Magnitude**;
-- **Altitude** (visina) i **Moon** (udaljenost i osvijetljenost Mjeseca), uz pokazivač od 10 kvadratića; crveni kvadratići znače da je Mjesec osvijetljen više od 70 % i iznad obzora;
+- **Altitude** (visina) i **Moon** (udaljenost i osvijetljenost Mjeseca), uz pokazivač od 10 kvadratića; crveni kvadratići znače da je Mjesec osvijetljen više od 70 % i iznad obzora, a „not up” da je Mjesec sredinom tranzita ispod obzora;
 - **Coverage** (pokrivenost) i vrijeme prekretanja meridijana;
 - ExoClock prioritet i izvor efemeride;
 - upozorenja;
 - **predviđena svjetlosna krivulja**: trapezni model; osjenčani pojas je ±σ oko sredine, a crvena crta je planirani prozor promatranja;
-- **putanja po nebu** (polarni graf: sredina = zenit, rub = obzor). Dio za vrijeme tranzita je podebljan, s ulaskom (puna točka) i izlaskom (kružić). Vaš lokalni obzor je ucrtan ako ste ga upisali;
+- **putanja po nebu** (nebo iznad vas, gledano prema gore: sredina = zenit, rub = obzor). N, E, S i W su sjever, istok, jug i zapad; istok je lijevo, obrnuto nego na karti. Dio za vrijeme tranzita je podebljan, s ulaskom (puna točka) i izlaskom (kružić). Vaš lokalni obzor je ucrtan ako ste ga upisali;
 - **Sky view**: snimke neba (Aladin Lite, DSS) s vidnim poljem vaše kamere. Učitavaju se s poslužitelja CDS-a tek kad kliknete.
 
 ---

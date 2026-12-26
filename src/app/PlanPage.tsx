@@ -193,7 +193,7 @@ export function Inspector({ event }: { event: TransitEvent | null }) {
           v={
             <span className="flex items-center gap-3">
               <Meter value={event.moonIllum} alert={event.moonIllum > 0.7 && event.moonAltMid > 0} label={`${S.inspector.moon} ${Math.round(event.moonIllum * 100)} %`} />
-              {event.moonSepDeg.toFixed(0)}° · {Math.round(event.moonIllum * 100)} %
+              {event.moonSepDeg.toFixed(0)}° · {Math.round(event.moonIllum * 100)} %{event.moonAltMid <= 0 && ` · ${S.inspector.moonDown}`}
             </span>
           }
         />

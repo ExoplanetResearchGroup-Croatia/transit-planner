@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Dates are UTC.
 
+## Unreleased
+
+- The strip above each night is labelled as sky and Moon altitude (its shading is twilight, not moonlight), and the data column says when the Moon is not up at mid-transit.
+- Sky track: compass letters sit outside the horizon ring, and the caption explains the orientation.
+
 ## 0.2.0 — 2026-11-22
 
 Redesign after user feedback ("too many clicks, too many pages, looks vibe-coded").
