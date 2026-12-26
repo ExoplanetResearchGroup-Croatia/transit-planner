@@ -39,7 +39,7 @@ If you decline the location request, the Setup page opens with the location moda
 **The nights.** Each night is one plot:
 
 - The big numeral is the date. Next to it: darkness from–to and Moon illumination. Warnings that apply to the whole night (for example, Moon more than 70 % illuminated) sit in the night header.
-- The thin strip above the rows shows twilight (lighter = brighter sky) and the Moon's altitude (dotted line).
+- The thin strip above the rows shows twilight (lighter = brighter sky) and the Moon's altitude (dotted line). The shading comes from the Sun only; the number on the right is the illuminated part of the Moon's disc.
 - Every candidate transit is a hairline across the night that **dips** at its predicted transit. The dip depth shows the transit depth (logarithmic, so deep transits stand out).
   - **Bold white** = scheduled.
   - **Grey** = candidate.
@@ -62,11 +62,11 @@ Working with the plot:
 - schedule / remove button;
 - observing window, ingress, mid and egress times;
 - ephemeris uncertainty (±σ), depth, duration, magnitude;
-- altitude and Moon, each with a 10-block meter (red blocks: the Moon is more than 70 % illuminated and above the horizon);
+- altitude and Moon, each with a 10-block meter (red blocks: the Moon is more than 70 % illuminated and above the horizon; "not up": the Moon is below the horizon at mid-transit);
 - coverage, flip time, ExoClock priority and ephemeris source;
 - warnings;
 - the **predicted light curve**: trapezoid model; the shaded band is ±σ on mid-transit and the red line is the planned observing window;
-- the **sky track**: polar alt-az plot with the zenith in the centre and the horizon on the ring. The transit part is bold, with ingress (filled dot) and egress (ring), and your local horizon is drawn if you entered one;
+- the **sky track**: the sky above you as seen looking up, with the zenith in the centre and the horizon on the ring. N, E, S and W are compass directions; east is on the left, the reverse of a ground map. The transit part is bold, with ingress (filled dot) and egress (ring), and your local horizon is drawn if you entered one;
 - **Sky view**: Aladin Lite DSS images with your camera's field of view. These are loaded from CDS only when you ask.
 
 ## Export

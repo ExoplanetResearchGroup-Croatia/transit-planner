@@ -133,7 +133,7 @@ export function NightPlot({ night, events, selected, conflicts, focusId, tz, zon
               })}
             </div>
             <div />
-            <div className="sticky left-0 z-10 flex items-center bg-bg caps text-faint">{S.plan.moon}</div>
+            <div className="sticky left-0 z-10 flex items-center bg-bg caps text-faint" title={S.plan.skyStripHint}>{S.plan.skyStrip}</div>
             <svg viewBox={`0 0 ${W} ${stripH}`} preserveAspectRatio="none" className="h-[30px] w-full" aria-hidden>
               {night.sunAlt.map((a, i) => {
                 const t0 = night.startMs + i * night.stepMin * 60_000;
@@ -143,7 +143,7 @@ export function NightPlot({ night, events, selected, conflicts, focusId, tz, zon
               })}
               <path d={moonPath} fill="none" stroke="var(--c-muted)" strokeWidth={1} strokeDasharray="1 3" vectorEffect="non-scaling-stroke" />
             </svg>
-            <div className="flex items-center text-[11px] text-faint">{Math.round(night.moonIllum * 100)} %</div>
+            <div className="flex items-center text-[11px] text-faint">{S.plan.moonLit(Math.round(night.moonIllum * 100))}</div>
 
             {/* rows: labels | one shared plot | times */}
             <div className="sticky left-0 z-10 mt-2 bg-bg pr-2" style={{ height }}>

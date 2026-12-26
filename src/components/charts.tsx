@@ -92,9 +92,9 @@ export function SkyTrack({ req, event, night, horizon, size = 240 }: { req: Pick
       })}
       {horizonPath && <path d={horizonPath} fill="var(--c-panel-2)" fillRule="evenodd" stroke="var(--c-grey)" strokeWidth={0.75} opacity={0.9} />}
       {(['N', 'E', 'S', 'W'] as const).map((l, i) => {
-        const [px, py] = pos(-12, i * 90);
+        const a = (i * Math.PI) / 2;
         return (
-          <text key={l} x={px} y={py + 3} textAnchor="middle" fontSize={10} className="caps" fill="var(--c-muted)">
+          <text key={l} x={c - (R + 10) * Math.sin(a)} y={c - (R + 10) * Math.cos(a) + 3} textAnchor="middle" fontSize={10} className="caps" fill="var(--c-muted)">
             {l}
           </text>
         );
