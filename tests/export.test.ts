@@ -190,6 +190,15 @@ describe('NINA', () => {
     expect(detectNinaVersion(corpus)).toBe('3.x');
   });
 
+  it('falls back to the built-in template when the custom one has no Deep Sky Object container (ExoPlanets plugin)', () => {
+    const exo = JSON.parse(fx('nina/plugin-exoplanets_TransitPlanetImagingSequence.json'));
+    const o = { tz: TZ, setExposure: true };
+    const r = buildNinaSequence(exo, template, [job()], o);
+    expect(r.json).toBe(buildNinaSequence(template, template, [job()], o).json);
+    expect(r.json).not.toContain('ExoPlanets');
+    expect(r.warnings[0]).toContain('built-in template is used instead');
+  });
+
   it('inspects the 1.11-era example template that NINA still ships', () => {
     const legacy = JSON.parse(fx('nina/nina-official_example_Basic-Sequence-Target.template.json'));
     const info = inspectTemplate(legacy);

@@ -4,6 +4,9 @@ All notable changes to this project are documented here. Dates are UTC.
 
 ## Unreleased
 
+- Catalog refresh: one TOI with an impossible transit duration no longer blocks the update of the whole TOI list (it had been stuck since 2026-11-21).
+- TESS candidates (TOI) show their TIC number in the night list, the details panel and the printed summary.
+- NINA export: a custom template without a Deep Sky Object container (for example an ExoPlanets plugin sequence) no longer stops the download; the built-in template, which needs no plugin, is used instead. Failed exports now show a message.
 - The strip above each night is labelled as sky and Moon altitude (its shading is twilight, not moonlight), and the data column says when the Moon is not up at mid-transit.
 - Sky track: compass letters sit outside the horizon ring, and the caption explains the orientation.
 

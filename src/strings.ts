@@ -130,6 +130,7 @@ export const S = {
     settings: 'Export settings',
     vendorApp: 'Smart telescope: use Spreadsheet or Calendar for target times.',
     downloaded: (f: string) => `Saved ${f}`,
+    failed: (m: string) => `Export failed: ${m}`,
   },
   exportSettings: {
     title: 'Export settings',

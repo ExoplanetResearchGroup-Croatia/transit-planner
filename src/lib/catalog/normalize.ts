@@ -53,6 +53,7 @@ function finalize(t: Omit<Target, 'id'>): Target | Reject {
   if (!Number.isFinite(t.t0) || t.t0 < 2400000) return { reason: 'missing or invalid T0' };
   if (!Number.isFinite(t.period) || t.period <= 0) return { reason: 'missing period' };
   if (!Number.isFinite(t.durationH) || t.durationH <= 0) return { reason: 'missing duration' };
+  if (t.durationH >= 72) return { reason: 'duration out of range' }; // same limit as checkCatalogFile
   if (!Number.isFinite(t.depthPpt) || t.depthPpt <= 0) return { reason: 'missing depth' };
   return { id: normName(t.name), ...t };
 }

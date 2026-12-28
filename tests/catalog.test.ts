@@ -53,6 +53,8 @@ describe('normalization', () => {
     expect(isReject(fromExoClock({ ...EXOCLOCK_ENTRY, ephem_mid_time_format: 'HJD_UTC' }))).toBe(true);
   });
   it('TOI row: ppm -> ppt, Tmag only', () => {
+    // checkCatalogFile refuses the whole file for such a row, so it must be dropped here
+    expect(isReject(fromToi({ ...TOI_ROW, pl_trandurh: 72 }))).toBe(true);
     const t = fromToi(TOI_ROW) as Target;
     expect(t.name).toBe('TOI-1032.01');
     expect(t.depthPpt).toBeCloseTo(3.4918, 3);

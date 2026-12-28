@@ -77,6 +77,8 @@ NINA's sequence JSON is version-bound, so TransitPlanner does **template substit
    - a full sequence;
    - a target file (a bare "Deep Sky Object" container);
    - any `.template.json` that contains a Deep Sky Object container.
+
+   Any other template (for example an ExoPlanets plugin sequence, which uses `ExoPlanetObjectContainer`) is replaced by the built-in one, which needs no plugin.
 2. For each transit of a night, the first `DeepSkyObjectContainer` is cloned and only these values change:
    - container `Name` and `Target.TargetName`;
    - `Target.InputCoordinates`, and the `Coordinates` of child items with `"Inherited": true` (Slew and center, altitude conditions);

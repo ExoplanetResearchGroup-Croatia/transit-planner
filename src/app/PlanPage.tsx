@@ -68,9 +68,13 @@ export function ExportMenu() {
   const nights = plan ? jobsByNight(plan.jobs).size : 0;
   const vendor = !!eq?.vendorApp;
   const go = async (fmt: ExportFormat) => {
-    const files = await runExport(fmt, eq, req);
-    if (fmt === 'share') setNote(S.export.shareCopied);
-    else if (files.length) setNote(S.export.downloaded(files.join(', ')));
+    try {
+      const files = await runExport(fmt, eq, req);
+      if (fmt === 'share') setNote(S.export.shareCopied);
+      else if (files.length) setNote(S.export.downloaded(files.join(', ')));
+    } catch (e) {
+      setNote(S.export.failed(e instanceof Error ? e.message : String(e)));
+    }
     setTimeout(() => setNote(null), 3500);
   };
   const item = (fmt: ExportFormat, title: string, desc: string, ext: string, disabled = false) => (
@@ -160,6 +164,7 @@ export function Inspector({ event }: { event: TransitEvent | null }) {
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-3">
         <h2 className="display text-[30px] break-words text-fg">{event.name}</h2>
+        {event.source === 'toi' && event.host && <p className="num text-sm text-fg">{event.host}</p>}
         <div className="flex flex-wrap items-center gap-3">
           <CodeStrip size="sm" on={[on ? 'red' : 'grey', ...(warns.length ? (['yellow'] as const) : []), ...(event.priority === 'alert' || event.priority === 'high' ? (['blue'] as const) : [])]} />
           <span className="num text-xs text-muted">
@@ -411,7 +416,10 @@ function PrintSummary({ plan }: { plan: TransitEvent[] }) {
           {plan.map((e) => (
             <tr key={e.id}>
               <td className="py-1 pr-2">{e.night}</td>
-              <td className="pr-2">{e.name}</td>
+              <td className="pr-2">
+                {e.name}
+                {e.source === 'toi' && e.host && ` (${e.host})`}
+              </td>
               <td className="pr-2">{formatRa(e.ra)}</td>
               <td className="pr-2">{formatDec(e.dec)}</td>
               <td className="pr-2">

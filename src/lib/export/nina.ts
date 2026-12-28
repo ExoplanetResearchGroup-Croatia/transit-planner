@@ -77,7 +77,7 @@ export interface TemplateInfo {
 export function inspectTemplate(doc: J): TemplateInfo {
   const problems: string[] = [];
   const dso = findFirst(doc, T.dso);
-  if (!dso) problems.push('The template has no "Deep Sky Object" target container (DeepSkyObjectContainer).');
+  if (!dso) problems.push('The template has no "Deep Sky Object" target container (DeepSkyObjectContainer). The built-in template is used instead.');
   let wait = 0;
   let cond = 0;
   let light = 0;
@@ -224,9 +224,13 @@ export interface NinaResult {
 /** Build one sequence file for one night's jobs. */
 export function buildNinaSequence(template: J, defaultTemplate: J, jobs: Job[], o: NinaOptions): NinaResult {
   const warnings: string[] = [];
-  const info = inspectTemplate(template);
-  if (!findFirst(template, T.dso)) throw new Error(info.problems[0]);
+  let info = inspectTemplate(template);
   warnings.push(...info.problems);
+  if (!findFirst(template, T.dso)) {
+    // e.g. an ExoPlanets plugin sequence, whose container takes its target and times from the plugin
+    template = defaultTemplate;
+    info = inspectTemplate(template);
+  }
   const nights = new Set(jobs.map((j) => j.night));
   if (nights.size > 1) warnings.push('NINA files carry clock times without a date: export one file per night.');
 

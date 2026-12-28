@@ -161,7 +161,8 @@ export function NightPlot({ night, events, selected, conflicts, focusId, tz, zon
                         focusId === e.id ? 'text-fg underline decoration-red decoration-2 underline-offset-4' : on ? 'text-fg hover:underline' : 'text-muted hover:text-fg',
                       )}
                     >
-                      {e.name}
+                      {e.name}{' '}
+                      {e.source === 'toi' && e.host && <span className="ml-0.5 text-[11px] text-muted">{e.host}</span>}
                     </button>
                     {warns.length > 0 && <TriangleAlert size={12} strokeWidth={1.5} className="shrink-0 text-yellow" aria-label={warns.map((w) => S.warnings[w]).join('; ')} />}
                   </div>
