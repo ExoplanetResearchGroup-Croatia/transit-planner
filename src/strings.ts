@@ -80,6 +80,9 @@ export const S = {
   inspector: {
     title: 'Transit',
     none: 'Select a transit on the plot to see its details.',
+    copy: (t: string) => `Copy ${t}`,
+    copied: 'Copied',
+    copyFailed: 'Copy failed',
     observe: 'Observe',
     ingress: 'Ingress',
     mid: 'Mid',

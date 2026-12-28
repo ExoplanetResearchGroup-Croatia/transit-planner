@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import * as Menu from '@radix-ui/react-dropdown-menu';
-import { Download, Link2, Printer, Settings2, RotateCcw, LoaderCircle } from 'lucide-react';
+import { Copy, Download, Link2, Printer, Settings2, RotateCcw, LoaderCircle } from 'lucide-react';
 import { useStore } from '../state/store';
 import { S } from '../strings';
 import { Badge, Button, CodeStrip, Meter, Segmented, cx } from '../components/ui';
@@ -146,6 +146,31 @@ function Row({ k, v, strong }: { k: string; v: React.ReactNode; strong?: boolean
   );
 }
 
+/** Text that copies itself on click. */
+function CopyText({ text }: { text: string }) {
+  const [note, setNote] = useState<string | null>(null);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setNote(S.inspector.copied);
+    } catch {
+      setNote(S.inspector.copyFailed);
+    }
+    setTimeout(() => setNote(null), 1500);
+  };
+  return (
+    <>
+      <button type="button" onClick={() => void copy()} title={S.inspector.copy(text)} className="group cursor-pointer text-left break-words hover:underline">
+        {text}
+        <Copy size={13} strokeWidth={1.5} aria-hidden className="ml-2 inline text-muted group-hover:text-fg" />
+      </button>
+      <span role="status" className="ml-2 font-sans text-xs font-normal text-muted">
+        {note}
+      </span>
+    </>
+  );
+}
+
 export function Inspector({ event }: { event: TransitEvent | null }) {
   const req = usePlanRequest();
   const result = useStore((s) => s.result);
@@ -163,8 +188,14 @@ export function Inspector({ event }: { event: TransitEvent | null }) {
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-3">
-        <h2 className="display text-[30px] break-words text-fg">{event.name}</h2>
-        {event.source === 'toi' && event.host && <p className="num text-sm text-fg">{event.host}</p>}
+        <h2 className="display text-[30px] break-words text-fg">
+          <CopyText key={event.name} text={event.name} />
+        </h2>
+        {event.source === 'toi' && event.host && (
+          <p className="num text-sm text-fg">
+            <CopyText key={event.host} text={event.host} />
+          </p>
+        )}
         <div className="flex flex-wrap items-center gap-3">
           <CodeStrip size="sm" on={[on ? 'red' : 'grey', ...(warns.length ? (['yellow'] as const) : []), ...(event.priority === 'alert' || event.priority === 'high' ? (['blue'] as const) : [])]} />
           <span className="num text-xs text-muted">
